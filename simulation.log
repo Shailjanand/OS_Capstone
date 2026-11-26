@@ -1,0 +1,74 @@
+[2026-11-13 12:59:24] [INFO   ] [OS_Kernel] Scheduling completed [FCFS]: 5 processes, Avg WT=11.40, Avg TAT=17.00
+[2026-11-13 12:59:24] [INFO   ] [OS_Kernel] Scheduling completed [SJF (Non-Preemptive)]: 5 processes, Avg WT=8.20, Avg TAT=13.80
+[2026-11-13 12:59:24] [INFO   ] [OS_Kernel] Scheduling completed [SRTF (Preemptive)]: 5 processes, Avg WT=6.60, Avg TAT=12.20
+[2026-11-13 12:59:24] [INFO   ] [OS_Kernel] Scheduling completed [Priority (Non-Preemptive)]: 5 processes, Avg WT=10.60, Avg TAT=16.20
+[2026-11-13 12:59:24] [INFO   ] [OS_Kernel] Scheduling completed [Round Robin (Q=2)]: 5 processes, Avg WT=13.00, Avg TAT=18.60
+[2026-11-13 12:59:24] [INFO   ] [OS_Kernel] Scheduling completed [Round Robin (Q=4)]: 5 processes, Avg WT=13.00, Avg TAT=18.60
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [FCFS]: 5 processes, Avg WT=11.40, Avg TAT=17.00
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [SJF (Non-Preemptive)]: 5 processes, Avg WT=8.20, Avg TAT=13.80
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [SRTF (Preemptive)]: 5 processes, Avg WT=6.60, Avg TAT=12.20
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [Priority (Non-Preemptive)]: 5 processes, Avg WT=10.60, Avg TAT=16.20
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [Round Robin (Q=2)]: 5 processes, Avg WT=13.00, Avg TAT=18.60
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [Round Robin (Q=4)]: 5 processes, Avg WT=13.00, Avg TAT=18.60
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Process scheduling benchmark completed.
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Contiguous memory allocation [First Fit]: 3/4 allocated. Total Int Frag=559 KB, Ext Frag=0 KB.
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Contiguous memory allocation [Best Fit]: 4/4 allocated. Total Int Frag=433 KB, Ext Frag=0 KB.
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Contiguous memory allocation [Worst Fit]: 3/4 allocated. Total Int Frag=659 KB, Ext Frag=0 KB.
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Contiguous memory allocation benchmark completed.
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Page replacement [FIFO]: Frames=3, Faults=9, Hits=3, Hit Ratio=25.00%
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Page replacement [LRU]: Frames=3, Faults=10, Hits=2, Hit Ratio=16.67%
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Page replacement [Optimal]: Frames=3, Faults=7, Hits=5, Hit Ratio=41.67%
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Page replacement [FIFO]: Frames=4, Faults=10, Hits=2, Hit Ratio=16.67%
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Page replacement [LRU]: Frames=4, Faults=8, Hits=4, Hit Ratio=33.33%
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Page replacement [Optimal]: Frames=4, Faults=6, Hits=6, Hit Ratio=50.00%
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Page replacement benchmark completed.
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Disk Scheduling [FCFS]: Total Movement=640, Avg Seek=80.00
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Disk Scheduling [SSTF]: Total Movement=236, Avg Seek=29.50
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Disk Scheduling [SCAN RIGHT]: Total Movement=331
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Disk Scheduling [C-SCAN RIGHT]: Total Movement=382
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Disk Scheduling [LOOK RIGHT]: Total Movement=299
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Disk Scheduling [C-LOOK RIGHT]: Total Movement=322
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Disk scheduling benchmark completed.
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [FCFS]: 5 processes, Avg WT=11.40, Avg TAT=17.00
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [SJF (Non-Preemptive)]: 5 processes, Avg WT=8.20, Avg TAT=13.80
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [SRTF (Preemptive)]: 5 processes, Avg WT=6.60, Avg TAT=12.20
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [Priority (Non-Preemptive)]: 5 processes, Avg WT=10.60, Avg TAT=16.20
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [Round Robin (Q=2)]: 5 processes, Avg WT=13.00, Avg TAT=18.60
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Scheduling completed [Round Robin (Q=4)]: 5 processes, Avg WT=13.00, Avg TAT=18.60
+[2026-11-13 12:59:29] [INFO   ] [OS_Kernel] Process scheduling benchmark completed.
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Saved process scheduling chart to charts\process_scheduling_comparison.png
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Scheduling completed [FCFS]: 5 processes, Avg WT=11.40, Avg TAT=17.00
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Scheduling completed [SJF (Non-Preemptive)]: 5 processes, Avg WT=8.20, Avg TAT=13.80
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Scheduling completed [SRTF (Preemptive)]: 5 processes, Avg WT=6.60, Avg TAT=12.20
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Scheduling completed [Priority (Non-Preemptive)]: 5 processes, Avg WT=10.60, Avg TAT=16.20
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Scheduling completed [Round Robin (Q=2)]: 5 processes, Avg WT=13.00, Avg TAT=18.60
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Scheduling completed [Round Robin (Q=4)]: 5 processes, Avg WT=13.00, Avg TAT=18.60
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Process scheduling benchmark completed.
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Saved Gantt chart to charts\process_gantt_chart.png
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Page replacement [FIFO]: Frames=3, Faults=9, Hits=3, Hit Ratio=25.00%
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Page replacement [LRU]: Frames=3, Faults=10, Hits=2, Hit Ratio=16.67%
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Page replacement [Optimal]: Frames=3, Faults=7, Hits=5, Hit Ratio=41.67%
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Page replacement [FIFO]: Frames=4, Faults=10, Hits=2, Hit Ratio=16.67%
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Page replacement [LRU]: Frames=4, Faults=8, Hits=4, Hit Ratio=33.33%
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Page replacement [Optimal]: Frames=4, Faults=6, Hits=6, Hit Ratio=50.00%
+[2026-11-13 12:59:30] [INFO   ] [OS_Kernel] Page replacement benchmark completed.
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Saved page replacement chart to charts\page_replacement_faults.png
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Disk Scheduling [FCFS]: Total Movement=640, Avg Seek=80.00
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Disk Scheduling [SSTF]: Total Movement=236, Avg Seek=29.50
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Disk Scheduling [SCAN RIGHT]: Total Movement=331
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Disk Scheduling [C-SCAN RIGHT]: Total Movement=382
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Disk Scheduling [LOOK RIGHT]: Total Movement=299
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Disk Scheduling [C-LOOK RIGHT]: Total Movement=322
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Disk scheduling benchmark completed.
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Saved disk scheduling chart to charts\disk_seek_comparison.png
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Contiguous memory allocation [First Fit]: 3/4 allocated. Total Int Frag=559 KB, Ext Frag=0 KB.
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Contiguous memory allocation [Best Fit]: 4/4 allocated. Total Int Frag=433 KB, Ext Frag=0 KB.
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Contiguous memory allocation [Worst Fit]: 3/4 allocated. Total Int Frag=659 KB, Ext Frag=0 KB.
+[2026-11-13 12:59:31] [INFO   ] [OS_Kernel] Contiguous memory allocation benchmark completed.
+[2026-11-13 12:59:32] [INFO   ] [OS_Kernel] Saved memory allocation chart to charts\memory_allocation_stats.png
+[2026-11-22 23:10:18] [INFO   ] [OS_Kernel] Scheduling completed [FCFS]: 5 processes, Avg WT=11.40, Avg TAT=17.00
+[2026-11-22 23:10:18] [INFO   ] [OS_Kernel] Scheduling completed [SJF (Non-Preemptive)]: 5 processes, Avg WT=8.20, Avg TAT=13.80
+[2026-11-22 23:10:18] [INFO   ] [OS_Kernel] Scheduling completed [SRTF (Preemptive)]: 5 processes, Avg WT=6.60, Avg TAT=12.20
+[2026-11-22 23:10:18] [INFO   ] [OS_Kernel] Scheduling completed [Priority (Non-Preemptive)]: 5 processes, Avg WT=10.60, Avg TAT=16.20
+[2026-11-22 23:10:18] [INFO   ] [OS_Kernel] Scheduling completed [Round Robin (Q=2)]: 5 processes, Avg WT=13.00, Avg TAT=18.60
+[2026-11-22 23:10:18] [INFO   ] [OS_Kernel] Scheduling completed [Round Robin (Q=4)]: 5 processes, Avg WT=13.00, Avg TAT=18.60
